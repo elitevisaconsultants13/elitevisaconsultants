@@ -1,0 +1,9 @@
+# GitHub Pages settings.
+# Files listed under "exclude" stay in this repository but are NOT published
+# on elitevisaconsultant.in. To publish one again, delete its line here.
+exclude:
+  - README.md
+  - CHANGELOG.txt
+  - "New folder/student visa.png"
+  - "New folder/boxicon.jpg"
+  - "New folder/Balamurugan.jpeg"
