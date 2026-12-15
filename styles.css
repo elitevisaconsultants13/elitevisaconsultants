@@ -111,7 +111,7 @@ header{position:relative;min-height:72vh;display:flex;align-items:flex-end;overf
 .faq-item h3{display:flex;justify-content:space-between;align-items:center;font-size:0.98rem;font-weight:700;}
 .faq-item h3::after{content:"+";font-size:1.3rem;color:var(--clay);transition:.25s;}
 .faq-item.open h3::after{transform:rotate(45deg);}
-.faq-item p{display:none;margin-top:10px;color:var(--muted);font-size:0.92rem;}
+.faq-item p{cursor:auto;display:none;margin-top:10px;color:var(--muted);font-size:0.92rem;}
 .faq-item.open p{display:block;}
 
 /* CONTACT */
