@@ -56,7 +56,9 @@
     b.setAttribute('aria-controls', a.id);
     q.textContent = '';
     q.appendChild(b);
-    item.addEventListener('click', function () {
+    item.addEventListener('click', function (e) {
+      // Let people read, select text in, or click links inside an open answer without it closing
+      if (item.classList.contains('open') && a.contains(e.target)) return;
       var open = item.classList.toggle('open');
       b.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
